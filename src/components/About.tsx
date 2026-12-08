@@ -28,25 +28,28 @@ const About = () => {
         <div className="space-y-10">
           {beats.map((beat) => (
             <div key={beat.label} className="space-y-3">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gray-500">
+              <p className="font-mono text-xs uppercase tracking-[0.2em] text-[var(--accent-ink)]">
                 {beat.label}
               </p>
-              <p className="text-lg text-gray-600 leading-relaxed">{beat.text}</p>
+              <p className="text-lg text-[var(--ink-muted)] leading-relaxed">{beat.text}</p>
             </div>
           ))}
         </div>
 
-        <div className="bg-[#f5f5f5] rounded-lg border-2 border-gray-900 p-8 lg:sticky lg:top-28">
-          <h3 className="text-xl font-semibold text-gray-900 mb-6">Quick facts</h3>
+        <div className="bg-[var(--surface)] rounded-xl shadow-sm p-8 lg:sticky lg:top-28">
+          <h3 className="text-xl font-semibold text-[var(--ink)] mb-6">Quick facts</h3>
           <dl className="space-y-5">
             {facts.map((fact) => (
-              <div key={fact.label} className="pb-5 border-b border-gray-300 last:border-b-0 last:pb-0">
-                <dt className="text-xs font-semibold uppercase tracking-[0.15em] text-gray-500">
+              <div
+                key={fact.label}
+                className="pb-5 border-b border-[var(--line)] last:border-b-0 last:pb-0"
+              >
+                <dt className="text-xs font-semibold uppercase tracking-[0.15em] text-[var(--ink-muted)]">
                   {fact.label}
                 </dt>
                 <dd
                   className={`mt-1.5 ${
-                    fact.placeholder ? 'text-gray-400 italic' : 'text-gray-900'
+                    fact.placeholder ? 'text-[var(--ink-muted)] italic' : 'text-[var(--ink)]'
                   }`}
                 >
                   {fact.value}

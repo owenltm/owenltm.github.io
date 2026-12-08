@@ -52,7 +52,7 @@ const Contact = () => {
   return (
     <Section id="contact" title="Contact">
       <div className="w-full">
-        <p className="text-lg text-gray-600 max-w-2xl mb-10">
+        <p className="text-lg text-[var(--ink-muted)] max-w-2xl mb-10">
           Open to full-stack roles and interesting projects — the fastest way to reach me:
         </p>
         <div className="grid sm:grid-cols-3 gap-4">
@@ -62,14 +62,14 @@ const Contact = () => {
               href={contact.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-4 p-5 bg-[#f5f5f5] border-2 border-gray-900 rounded-lg text-gray-900 hover:bg-gray-100 transition-colors"
+              className="flex items-center gap-4 p-5 bg-[var(--surface)] rounded-xl shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200"
             >
               <span className="shrink-0">{contact.icon}</span>
               <span className="min-w-0">
-                <span className="block text-xs font-semibold uppercase tracking-[0.15em] text-gray-500">
+                <span className="block font-mono text-[10px] uppercase tracking-[0.2em] text-[var(--accent-ink)]">
                   {contact.label}
                 </span>
-                <span className="block truncate">{contact.value}</span>
+                <span className="block truncate text-[var(--ink)]">{contact.value}</span>
               </span>
             </a>
           ))}

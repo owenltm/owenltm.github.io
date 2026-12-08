@@ -8,7 +8,7 @@ type Pillar = {
 };
 
 const Chip = ({ label }: { label: string }) => (
-  <span className="px-3 py-1 bg-white border border-gray-900 rounded-full text-sm text-gray-900">
+  <span className="px-3 py-1 bg-[var(--surface-2)] rounded-full text-sm text-[var(--ink)]">
     {label}
   </span>
 );
@@ -18,31 +18,29 @@ const Skills = () => {
 
   return (
     <Section id="skills" title="Skills & Technologies">
-      <div className="border-t-2 border-gray-900 w-full">
+      <div className="bg-[var(--surface)] rounded-xl shadow-sm overflow-hidden divide-y divide-[var(--line)] w-full">
         {pillars.map((pillar, index) => (
           <div
             key={pillar.title}
-            className="flex flex-col md:flex-row gap-6 md:gap-12 py-10 border-b-2 border-gray-900"
+            className="grid md:grid-cols-[3rem_1fr_16rem] gap-x-8 gap-y-3 p-6 md:p-8 hover:bg-black/[0.02] transition-colors"
           >
-            <div className="md:w-80 shrink-0">
-              <p className="text-sm font-mono text-gray-500 mb-2">
-                {String(index + 1).padStart(2, '0')}
-              </p>
-              <h3 className="text-2xl font-semibold text-gray-900">{pillar.title}</h3>
-            </div>
-            <div className="flex-1 space-y-5">
-              <div className="space-y-2">
+            <span className="font-mono text-xl text-[var(--accent-ink)]">
+              {String(index + 1).padStart(2, '0')}
+            </span>
+            <div>
+              <h3 className="text-lg font-semibold text-[var(--ink)]">{pillar.title}</h3>
+              <div className="mt-1 space-y-1">
                 {pillar.claims.map((claim) => (
-                  <p key={claim} className="text-lg text-gray-600">
+                  <p key={claim} className="text-sm text-[var(--ink-muted)]">
                     {claim}
                   </p>
                 ))}
               </div>
-              <div className="flex flex-wrap gap-2">
-                {pillar.chips.map((chip) => (
-                  <Chip key={chip} label={chip} />
-                ))}
-              </div>
+            </div>
+            <div className="flex flex-wrap gap-2 md:justify-end md:content-start">
+              {pillar.chips.map((chip) => (
+                <Chip key={chip} label={chip} />
+              ))}
             </div>
           </div>
         ))}

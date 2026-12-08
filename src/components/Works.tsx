@@ -7,6 +7,7 @@ interface ProjectCardProps {
   description: string;
   technologies: string[];
   imageUrl?: string | null;
+  index: number;
 }
 
 const Chips = ({ technologies }: { technologies: string[] }) => (
@@ -14,7 +15,7 @@ const Chips = ({ technologies }: { technologies: string[] }) => (
     {technologies.map((tech) => (
       <span
         key={tech}
-        className="px-3 py-1 bg-white border border-gray-900 rounded-full text-sm text-gray-900"
+        className="px-3 py-1 bg-[var(--surface-2)] rounded-full text-sm text-[var(--ink)]"
       >
         {tech}
       </span>
@@ -22,35 +23,42 @@ const Chips = ({ technologies }: { technologies: string[] }) => (
   </div>
 );
 
-const ProjectCard = ({ title, description, technologies, imageUrl }: ProjectCardProps) => (
-  <div className="bg-[#f5f5f5] rounded-lg border-2 border-gray-900 overflow-hidden flex flex-col">
+const ProjectCard = ({ title, description, technologies, imageUrl, index }: ProjectCardProps) => (
+  <article className="bg-[var(--surface)] rounded-xl shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 overflow-hidden flex flex-col">
     {imageUrl && (
-      <div className="relative aspect-[4/3] bg-white">
-        <Image
-          src={imageUrl}
-          alt={title}
-          fill
-          sizes="(min-width: 1024px) 50vw, 100vw"
-          className="object-contain"
-        />
+      <div className="p-3">
+        <div className="relative aspect-[4/3] bg-[var(--surface-2)] rounded-lg overflow-hidden">
+          <Image
+            src={imageUrl}
+            alt={title}
+            fill
+            sizes="(min-width: 1024px) 50vw, 100vw"
+            className="object-contain"
+          />
+        </div>
       </div>
     )}
-    <div className="p-8 space-y-4">
-      <h3 className="text-2xl font-semibold text-gray-900">{title}</h3>
-      <p className="text-gray-600 leading-relaxed">{description}</p>
+    <div className={`px-6 pb-6 space-y-3 ${imageUrl ? '' : 'pt-6'}`}>
+      <div className="flex items-start justify-between gap-4">
+        <h3 className="text-xl font-semibold text-[var(--ink)]">{title}</h3>
+        <span className="pt-1 font-mono text-xs text-[var(--accent-ink)]">
+          {String(index + 1).padStart(2, '0')}
+        </span>
+      </div>
+      <p className="text-sm text-[var(--ink-muted)] leading-relaxed">{description}</p>
       <Chips technologies={technologies} />
     </div>
-  </div>
+  </article>
 );
 
 const Works = () => {
-  const projects: ProjectCardProps[] = projectsData;
+  const projects: Omit<ProjectCardProps, 'index'>[] = projectsData;
 
   return (
     <Section id="works" title="Recent Works">
       <div className="grid lg:grid-cols-2 gap-6 w-full">
         {projects.map((project, index) => (
-          <ProjectCard key={index} {...project} />
+          <ProjectCard key={project.title} index={index} {...project} />
         ))}
       </div>
     </Section>
