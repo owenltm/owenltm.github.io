@@ -1,39 +1,20 @@
 [
   {
     "title": "Challengers App",
-    "description": "A mobile app that encourages users to create, join, and complete community challenges — designed to foster motivation and friendly competition.",
-    "role": "Developed the Android application's user interface and core functionalities, including API integration and local data handling.",
-    "features": [
-      "Create and publish challenges with detailed steps",
-      "Join challenges and track progress",
-      "User profiles with earned medals and a global leaderboard"
-    ],
+    "description": "A community-challenge app where people create, join, and complete challenges together. I built the Android UI and core flows — challenge creation, progress tracking, and a medal-based leaderboard — plus the API integration and local storage underneath.",
     "technologies": ["Android", "Java", "REST API", "SQLite"],
     "imageUrl": "/assets/img/challengers.png"
   },
   {
     "title": "Property Listing Website",
-    "description": "A modern real estate platform for browsing and filtering property listings such as villas and land plots — optimized for usability and lead conversion.",
-    "role": "Co-developed the project with the team. Focused on building robust API endpoints with Laravel and implementing interactive features on the frontend using Next.js.",
-    "features": [
-      "Browse latest property listings",
-      "Advanced filtering by area, type, bathrooms, and more",
-      "Detailed listing pages with photos and descriptions",
-      "Save properties to a shortlist for later"
-    ],
+    "description": "A real estate platform for browsing and filtering villa and land listings, built for lead conversion. I co-developed it end to end: the Laravel API for listings and filtering, and the Next.js frontend with detail pages and a saved shortlist.",
     "technologies": ["Laravel", "REST API", "Next.js", "Tailwind CSS", "MySQL"],
     "imageUrl": "/assets/img/property-bali-sale.png"
   },
   {
     "title": "Customer Service Chatbot",
-    "description": "Internal chatbot assistant built to handle stock keeping and other administration tasks, leveraging AI language model integration for effective query understanding and response.",
-    "role": "Developed the chatbot's backend logic and integrated it with an AI language model to understand and respond to queries effectively.",
-    "features": [
-      "Natural language understanding for stock keeping and administration",
-      "AI-powered responses to internal queries",
-      "Integration with existing business workflows"
-    ],
-    "technologies": ["Typescript", "AI SDK", "Webhooks"],
+    "description": "An internal assistant that answers stock-keeping and admin questions in natural language. I built the backend logic and wired it to an AI language model, then integrated it with existing business workflows.",
+    "technologies": ["TypeScript", "AI SDK", "Webhooks"],
     "imageUrl": null
   }
-] 
+]

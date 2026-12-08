@@ -21,4 +21,4 @@ const Section = ({ id, title, children, className = '' }: SectionProps) => {
   );
 };
 
-export default Section; 
+export default Section;

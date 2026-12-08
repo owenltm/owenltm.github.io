@@ -2,47 +2,52 @@
 
 ---
 
+## North Star
+I am a full-stack engineer who builds cross platform management tools, data models, and APIs, using Laravel/AdonisJS, flutter, and leveraging AI agents.
+
+one-liner:
+Full-stack engineer building data-heavy web platforms, mobile apps, and AI-agent workflows
+
+---
+
 ## 1. Hero Section
 
 ### Headline
-**Mobile App Developer**
+**Full-Stack Engineer building Websites, Mobile Application & AI Agents**
 
 ### Subheadline
-*I build full-stack solutions — mobile, web, and everything in between.*
+*Full-stack engineer building data-heavy web platforms, mobile apps, and AI-agent workflows*
 
 ### Call to Action (CTA)
-- [View Projects](#works)
-- [Get to Know Me](#about-me)
+- [See my works](#works)
+- [About me](#about-me)
 
 ---
 
 ## 2. About Me
 
 ### Bio
-I’m **Owen Lwiantoro**, a mobile app developer who enjoys turning simple interactions into meaningful digital experiences. I’m passionate about creating apps that respond intuitively and make users’ lives easier.
-
-My primary focus is on building mobile applications using Flutter and Kotlin. I also work on full-stack projects with Next.js and Laravel, giving me the ability to develop complete solutions from frontend to backend.
-
-I’m eager to grow further in mobile development roles where I can contribute to building apps that are both functional and enjoyable.
-
-Outside of coding, I unwind by playing racing and puzzle games — a fun way to recharge and keep my problem-solving skills sharp.
+I’m **Owen Lwiantoro**, a full stack developer with experience on building web applications, REST APIs, and Mobile Application. Started my career as a Mobile Developer and expanding into full-stack architecture allowing me to own entire project lifecycle, changing business requirement into software. I build management tools, design data models, and integrate third-party services, connecting to intuitive user interface allowing teams visibility and control over their workflows
 
 ---
 
 ## 3. Skills & Technologies
 
+### Full-Stack Web & Backend Architecture
+- **Backend & APIs:** Architect relational data models, role-based auth, and REST APIs using **Laravel**, **AdonisJS**, **MySQL**, and **Firebase**
+- **Frontend & Dashboards:** Build responsive CRMs and internal management interfaces with **Next.js**, **React**, **Vue**, and **Tailwind CSS**
+
 ### Mobile Development
-- Deliver high-quality cross-platform apps using **Flutter** and **Kotlin**
-- Prioritize performance, visual consistency, and user-friendly interactions
+- **Cross-Platform & Native:** Deliver production mobile applications using **Flutter** and **Native Android**
+- **Connected Ecosystems:** Integrate mobile clients directly with backend APIs, handling push notifications, auth state, and real-time data sync
 
-### Full-Stack Web Development
-- Engineer responsive frontends with **Next.js**, **React**, and **Tailwind CSS**
-- Build robust APIs and backend services using **Laravel**, **MySQL**, and **Firebase**
+### AI Agent Orchestration & Automation
+- **System Integration:** Connect LLM workflows safely into existing CRM backends and third-party APIs *(n8n, LangChain, Mastra)*
+- **Development Automation** Using LLM to leverage software development and testing (openCode, Claude Code, Codex)
 
-### How I Work
-- Rapid prototyping and iterative development to align with evolving project goals
-- Collaborative workflows with **Git**, **GitHub**, and **Figma**
-- End-to-end understanding of the product lifecycle — from concept to launch
+### Engineering & Delivery
+- **End-to-End Ownership:** Scope, architect, and ship production software from database schema to deployment
+- **Collaboration & Tooling:** Version control, code review, and UI handoff using **Git**, **GitHub**, and **Figma**
 
 ---
 
