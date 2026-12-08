@@ -1,18 +1,5 @@
 @import 'tailwindcss';
 
-@theme {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-}
-
-/*
-  The default border color has changed to `currentcolor` in Tailwind CSS v4,
-  so we've added these compatibility styles to make sure everything still
-  looks the same as it did with Tailwind CSS v3.
-
-  If we ever want to remove these styles, we need to add an explicit border
-  color utility to any element that depends on these defaults.
-*/
 @layer base {
   *,
   ::after,
@@ -24,20 +11,17 @@
 }
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --bg: #f5f5f5;
+  --surface: #eeeeee;
+  --surface-2: #ffffff;
+  --line: rgba(17, 17, 17, 0.08);
+  --ink: #111111;
+  --ink-muted: #525252;
+  --accent: #ff9933;
+  --accent-ink: #b35702;
 }
 
 body {
-  /* color: var(--foreground);
-  background: var(--background); */
-  background-color: #f5f5f5;
+  background-color: var(--bg);
   font-family: Arial, Helvetica, sans-serif;
 }
