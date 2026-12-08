@@ -29,18 +29,6 @@ const Navbar = () => {
     { href: '#contact', label: 'Contact' },
   ];
 
-  const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
-    if (href.startsWith('#')) {
-      e.preventDefault();
-      const id = href.replace('#', '');
-      const el = document.getElementById(id);
-      if (el) {
-        el.scrollIntoView({ behavior: 'smooth' });
-        setIsMobileMenuOpen(false);
-      }
-    }
-  };
-
   return (
     <>
       <nav
@@ -62,8 +50,7 @@ const Navbar = () => {
                   <a
                     key={link.href}
                     href={link.href}
-                    className="rounded-full bg-[var(--accent)] text-black px-4 py-1.5 font-medium hover:brightness-95 transition"
-                    onClick={(e) => handleNavClick(e, link.href)}
+                    className="rounded-full bg-[var(--accent)] text-gray-800 px-4 py-1.5 font-medium hover:brightness-95 transition"
                   >
                     {link.label}
                   </a>
@@ -72,7 +59,6 @@ const Navbar = () => {
                     key={link.href}
                     href={link.href}
                     className="text-[var(--ink-muted)] hover:text-[var(--accent-ink)] transition-colors"
-                    onClick={(e) => handleNavClick(e, link.href)}
                   >
                     {link.label}
                   </a>
@@ -133,7 +119,7 @@ const Navbar = () => {
                 <a
                   href={link.href}
                   className="text-3xl text-[var(--ink)] hover:text-[var(--accent-ink)] transition-colors"
-                  onClick={(e) => handleNavClick(e, link.href)}
+                  onClick={closeMobileMenu}
                 >
                   {link.label}
                 </a>
