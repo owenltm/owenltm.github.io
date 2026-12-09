@@ -33,8 +33,8 @@ const Hero = () => {
               </div>
             </div>
 
-            <div className="w-full items-end self-start">
-              <HeroWorkStack className="max-w-md sm:max-w-lg xl:max-w-xl" />
+            <div className="flex w-full justify-center lg:justify-end">
+              <HeroWorkStack className="max-w-md sm:max-w-lg xl:max-w-2xl" />
             </div>
           </div>
 

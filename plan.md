@@ -29,6 +29,19 @@ Full-stack engineer building data-heavy web platforms, mobile apps, and AI-agent
 ### Bio
 I’m **Owen Lwiantoro**, a full stack developer with experience on building web applications, REST APIs, and Mobile Application. Started my career as a Mobile Developer and expanding into full-stack architecture allowing me to own entire project lifecycle, changing business requirement into software. I build management tools, design data models, and integrate third-party services, connecting to intuitive user interface allowing teams visibility and control over their workflows
 
+### Beats
+
+#### As a Full-stack Developer
+I build data-heavy web platforms and mobile apps, turning business requirements into practical software. I design data models, build management tools, and integrate third-party services, connecting them to intuitive user interfaces that give teams visibility and control over their workflows. My current stack includes Laravel and Next.js for web applications, Flutter for cross-platform mobile, and SQL databases.
+
+#### Outside of work
+Outside of coding, I unwind with racing and puzzle games to recharge and keep problem-solving sharp.
+
+### Quick Facts
+- **Focus:** Web platforms · REST APIs · Mobile apps
+- **Stack:** Laravel · Next.js · React · Flutter · MySQL
+- **Based in:** Denpasar, Bali
+
 ---
 
 ## 3. Skills & Technologies

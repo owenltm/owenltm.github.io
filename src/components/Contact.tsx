@@ -6,7 +6,7 @@ const Contact = () => {
     <Section id="contact" title="Contact">
       <div className="w-full">
         <p className="text-lg text-[var(--ink-muted)] max-w-2xl mb-10">
-          Open to full-stack roles and interesting projects — the fastest way to reach me:
+          Open to full-stack roles and interesting projects, here is the fastest way to reach me:
         </p>
         <div className="grid sm:grid-cols-3 gap-4">
           {socials.map(({ label, value, href, Icon }) => (

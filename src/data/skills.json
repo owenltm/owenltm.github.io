@@ -5,7 +5,7 @@
       "Architect relational data models, role-based auth, and REST APIs",
       "Build responsive CRMs and internal management dashboards"
     ],
-    "chips": ["Laravel", "AdonisJS", "MySQL", "Firebase", "Next.js", "React", "Vue", "Tailwind CSS"]
+    "chips": ["Laravel", "AdonisJS", "Next.js", "React", "Vue", "Tailwind CSS"]
   },
   {
     "title": "Mobile Development",
@@ -21,7 +21,7 @@
       "Connect LLM workflows safely into CRM backends and third-party APIs",
       "Use coding agents to accelerate development and testing"
     ],
-    "chips": ["n8n", "LangChain", "Mastra", "openCode", "Claude Code", "Codex"]
+    "chips": ["n8n", "LangChain", "Mastra", "openCode", "Claude Code"]
   },
   {
     "title": "Engineering & Delivery",
@@ -29,6 +29,6 @@
       "Scope, architect, and ship production software end to end",
       "Version control, code review, and UI handoff"
     ],
-    "chips": ["Git", "GitHub", "Figma"]
+    "chips": ["Git", "Docker", "Figma"]
   }
 ]

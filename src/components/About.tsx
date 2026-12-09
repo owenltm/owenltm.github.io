@@ -2,12 +2,8 @@ import Section from './Section';
 
 const beats = [
   {
-    label: 'What I build',
-    text: 'I build data-heavy web platforms and mobile apps, turning business requirements into software. Most of that work lives between the database and the screen — designing data models and REST APIs, building the dashboards that sit on top of them, and integrating third-party services so teams get visibility and control over their workflows.',
-  },
-  {
-    label: 'How I work',
-    text: 'From database schema to deployment, I scope, architect, and ship production software — Laravel and AdonisJS on the backend, Next.js and React on the frontend, Flutter when a mobile client is part of the picture. I orchestrate AI coding agents with repo-level contracts and phased task plans to keep delivery fast and consistent.',
+    label: 'As a Full-stack Developer',
+    text: 'I build data-heavy web platforms and mobile apps, turning business requirements into practical software. I design data models, build management tools, and integrate third-party services, connecting them to intuitive user interfaces that give teams visibility and control over their workflows. My current stack includes Laravel and Next.js for web applications, Flutter for cross-platform mobile, and SQL databases.',
   },
   {
     label: 'Outside of work',
@@ -16,9 +12,13 @@ const beats = [
 ];
 
 const facts = [
-  { label: 'Focus', value: 'Web platforms · REST APIs · Mobile apps', placeholder: false },
-  { label: 'Stack', value: 'Laravel · AdonisJS · Next.js · React · Flutter · MySQL', placeholder: false },
-  { label: 'Based in', value: 'Denpasar, Bali', placeholder: false },
+  { label: 'Focus', value: ['Web platforms', 'REST APIs', 'Mobile apps', 'AI Agent Orchestration'], placeholder: false },
+  {
+    label: 'Stack',
+    value: ['Laravel', 'Next.js', 'Flutter', 'SQL Database', 'Docker'],
+    placeholder: false,
+  },
+  { label: 'Based in', value: ['Denpasar, Bali'], placeholder: false },
 ];
 
 const About = () => {
@@ -48,11 +48,13 @@ const About = () => {
                   {fact.label}
                 </dt>
                 <dd
-                  className={`mt-1.5 ${
+                  className={`mt-1.5 flex flex-wrap gap-x-6 gap-y-1 ${
                     fact.placeholder ? 'text-[var(--ink-muted)] italic' : 'text-[var(--ink)]'
                   }`}
                 >
-                  {fact.value}
+                  {fact.value.map((item) => (
+                    <span key={item}>{item}</span>
+                  ))}
                 </dd>
               </div>
             ))}

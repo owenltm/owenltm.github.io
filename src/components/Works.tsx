@@ -27,7 +27,7 @@ const ProjectCard = ({ title, description, technologies, imageUrl, index }: Proj
   <article className="bg-[var(--surface)] rounded-xl shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 overflow-hidden flex flex-col">
     {imageUrl && (
       <div className="p-3">
-        <div className="relative aspect-[4/3] bg-[var(--surface-2)] rounded-lg overflow-hidden">
+        <div className="relative aspect-[16/9] bg-[var(--surface-2)] rounded-lg overflow-hidden">
           <Image
             src={imageUrl}
             alt={title}

@@ -5,12 +5,12 @@ import { useState } from 'react';
 
 const projects = [
   {
-    src: '/assets/img/vendmin.jpg',
+    src: '/assets/img/vendmin.png',
     name: 'VendMin',
     alt: '',
   },
   {
-    src: '/assets/img/grt-studio.jpg',
+    src: '/assets/img/grt-studio.png',
     name: 'GratiaStudio',
     alt: '',
   },
@@ -24,12 +24,12 @@ const HeroWorkStack = ({ className = 'max-w-md' }: { className?: string }) => {
   };
 
   return (
-    <div className={`ml-auto flex w-full flex-col items-end gap-4 ${className}`}>
+    <div className={`flex w-full flex-col items-center gap-4 lg:items-end ${className}`}>
       <button
         type="button"
         onClick={showNext}
         aria-label="Show next project"
-        className="group relative aspect-[4/3] w-full cursor-pointer"
+        className="group relative aspect-[16/9] w-full cursor-pointer"
       >
         {projects.map((project, index) => {
           const isFront = index === active;
