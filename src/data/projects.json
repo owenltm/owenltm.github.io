@@ -1,15 +1,15 @@
 [
   {
-    "title": "Challengers App",
-    "description": "A community-challenge app where people create, join, and complete challenges together. I built the Android UI and core flows — challenge creation, progress tracking, and a medal-based leaderboard — plus the API integration and local storage underneath.",
-    "technologies": ["Android", "Java", "REST API", "SQLite"],
-    "imageUrl": "/assets/img/challengers.png"
+    "title": "Gratia Studio Storefront & Dashboard",
+    "description": "A 3D printing storefront build with Next.JS and ThreeJS for customer landing page and customized model orders. The dashboard is built with AdonisJS and VueJS for managing orders, customers, and products. I built the frontend and backend, including the 3D model viewer and order management system, utilizing S3 Compatible Storage for product images and receipts, and MySQL for data storage.",
+    "technologies": ["Next.js", "AdonisJS", "VueJS", "Tailwind CSS", "ThreeJS", "MySQL", "S3 Storage"],
+    "imageUrl": "/assets/img/grt-studio.png"
   },
   {
-    "title": "Property Listing Website",
-    "description": "A real estate platform for browsing and filtering villa and land listings, built for lead conversion. I co-developed it end to end: the Laravel API for listings and filtering, and the Next.js frontend with detail pages and a saved shortlist.",
-    "technologies": ["Laravel", "REST API", "Next.js", "Tailwind CSS", "MySQL"],
-    "imageUrl": "/assets/img/property-bali-sale.png"
+    "title": "VendMin Smart Vending Machine",
+    "description": "Multi-tenant vending management and point-of-sale system, created using AdonisJS and VueJS. I built the frontend dashboard, and the admin panel for managing vending machines, products, and transactions. Utilizing S3 Compatible Storage for product images and receipts, and MySQL for data storage.",
+    "technologies": ["AdonisJS", "VueJS", "Tailwind CSS",  "MySQL", "S3 Storage"],
+    "imageUrl": "/assets/img/vendmin.png"
   },
   {
     "title": "Customer Service Chatbot",
